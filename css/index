@@ -1,0 +1,17 @@
+<script>
+function confirmarPago() {
+    const pagos = document.querySelectorAll('input[name="pago"]');
+    let seleccionado = false;
+
+    pagos.forEach(p => {
+        if (p.checked) seleccionado = true;
+    });
+
+    if (!seleccionado) {
+        alert("Seleccione un medio de pago");
+        return;
+    }
+
+    document.getElementById("pagoConfirmado").style.display = "block";
+}
+</script>
